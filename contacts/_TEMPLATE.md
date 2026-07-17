@@ -1,33 +1,23 @@
-<!--
-Canonical shape for a contact. Copy this to contacts/<firstname-lastname>.md.
-Keep the sections in this order — that sameness is what makes the system intuitive.
--->
-
 # {Name} — {Company}
-
-- **Role angle:** {the job/team you're aiming at, or "informational"}
-- **Email:** {address, or "need to find"}
-- **Found via:** {LinkedIn / job post / referral / their blog}
+- **Role angle:** {job/team or "informational"}
+- **Email:** {address or "need to find"}
+- **Found via:** {source}
 - **Status:** `researching`
 - **Follow-up due:** —
 
-## Why them (the reason this email isn't generic)
-{The specific, true reason you're contacting *this* person. If you can't fill this
-in, you're not ready to draft.}
+## Why them (the reason this isn't generic)
+{Specific, true reason. If you can't fill this, you're not ready to draft.}
 
 ## Research notes
-- {recent thing they shipped / wrote / spoke about}
-- {a problem their team seems to have that you can speak to}
-- {mutual connection, shared background, anything real}
+- {recent thing they shipped/wrote/said}
+- {a problem you can speak to}
 
 ## The hook
-{One sentence: the specific opener that proves you did your homework. This is the
-make-or-break line.}
+{One sentence proving you did your homework.}
 
 ## Draft
-> Subject: {short, specific, not salesy}
->
-> {body — see voice.md. Short. Their world first, your relevance second, a small ask.}
+> Subject: {short, specific}
+> {body — their world first, your relevance second, small ask}
 
 ## History
 - {date} — created
