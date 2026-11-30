@@ -38,18 +38,18 @@ Cover letter: `~/Documents/resume/RichTillman_CoverLetter_LiveKit.docx` (regener
 >
 > Hi LiveKit team — I applied for the Product Engineer role. The role is squarely what I
 > do: I don't just build frontends, I build the tools developers use. For the past year
-> my focus has been ForgeKit — an open-source CLI + MCP toolchain (~5,700 npm installs):
+> my focus has been ForgeKit — an open-source CLI + MCP toolchain (12,700+ npm downloads):
 > a CLI that scaffolds production monorepos, two MCP servers exposing tooling to AI
 > agents, and a Storybook/CI pipeline. It's exactly the genre of dev-facing surface
 > you're hiring for, shipped end-to-end, and it's agent-callable — so I understand the
 > developers building agentic AI on LiveKit from the inside. Before that, Engineering
-> Director at Redesign Health (50+ component design system, data-viz perf work).
+> Director at Redesign Health (74-component design system, data-viz perf work).
 > Fastest look at how I build: richtillman.xyz · forgekit.cloud. Happy to do a work
 > sample whenever useful. Thanks — Rich · richtillman@pm.me · github.com/effinrich
 
 ## CHANNEL 3 — LinkedIn connect (≤300; founders public if you want a warm touch)
 > Hi [Name] — applied for the Product Engineer role. I build dev tooling: ForgeKit, an
-> open-source CLI + MCP toolchain (~5,700 npm installs) — exactly the dev-facing surfaces
+> open-source CLI + MCP toolchain (12,700+ npm downloads) — exactly the dev-facing surfaces
 > LiveKit is hiring for, and agent-callable. Portfolio: richtillman.xyz. Would love to be
 > on your radar.
   (Founders: Russ d'Sa — linkedin.com/in/russelldsa · David Zhao — linkedin.com/in/davidzhao)

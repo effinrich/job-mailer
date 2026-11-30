@@ -21,27 +21,27 @@ Engineering.
 Senior/Principal Frontend Engineer shipping production React UI apps and design
 systems at scale. Modern stack throughout — React 19, TypeScript 5.x (strict),
 TanStack Router/Query/Start, Tailwind CSS 4, Figma + Figma Code Connect.
-Double-promoted to Engineering Director at Redesign Health (50+ component design
+Double-promoted to Engineering Director at Redesign Health (74-component design
 system, 30% dev-time cut). Shipped a 200-component React/React Native library at
 Freebird and a $400K/mo browser-based AR app for NARS. Creator of ForgeKit, an MCP
-toolchain (5,703+ npm installs) bridging Figma design systems to production React.
+toolchain (12,700+ npm downloads) bridging Figma design systems to production React.
 Targeting Senior / Staff / Principal FE on React-heavy product + design-system teams.
 
 ## Career impact (hook metrics)
-- **5,703+** external npm installs — ForgeKit MCP packages, active production adoption
+- **12,700+** npm downloads — ForgeKit MCP packages, active production adoption
 - **$400K/mo** revenue lift — browser-based AR app for NARS Cosmetics
 - **200+** component React library (B2B, B2C, React Native) at Freebird
 - **500K+** monthly active users across shipped React Native apps
-- **50+** design-system components, 30% dev-time reduction (Redesign Health)
+- **74** design-system components, 30% dev-time reduction (Redesign Health)
 - **40%** rendering-overhead reduction via custom hooks + Zustand
 
 ## Experience
 
 ### Engineering Director — Staff Frontend Engineer & Tech Lead (0→1)
-**Redesign Health · Remote · Jul 2022 – May 2024**
+**Redesign Health · Remote · Jul 2022 – Apr 2024**
 - Double-promoted (skip-level) to Eng Director; managed direct reports, ran 1:1s, coordinated delivery across 3 cross-functional teams (15+ members) while staying hands-on.
 - Proprietary onboarding method (Storybook + feature-based architecture + custom hooks) — trained 2 backend engineers to production React in 1 month.
-- React design system, 50+ components (Storybook + Chromatic) — 30% dev-time reduction across 10–15 eng org.
+- React design system, 74 components (Storybook + Chromatic) — 30% dev-time reduction across 10–15 eng org.
 - 20+ data-viz components (custom hooks + Zustand) — 40% rendering-overhead reduction; Chromatic visual-regression catching regressions pre-merge.
 - Fixture-based mock-API strategy unblocked a high-stakes demo on a 2-day deadline.
 
@@ -53,8 +53,8 @@ Targeting Senior / Staff / Principal FE on React-heavy product + design-system t
 
 ### Founding Frontend Engineer (0→1)
 **PHC Global · Remote · Jul 2021 – Jan 2022**
-- Foundational Nx monorepo for B2B fintech dashboard (30+ shared libs, gRPC middleware) — 40% DX improvement.
-- Refined UX across 8+ fintech workflows — +35% NPS. Cut infra cost 30%; shipped 8 weeks early on GCP, gRPC, Helm, Kubernetes.
+- Foundational Nx monorepo for healthtech platform (30+ shared libs, gRPC middleware) — 40% DX improvement.
+- Refined UX across 8+ workflows — +35% NPS. Cut infra cost 30%; shipped 8 weeks early on GCP, gRPC, Helm, Kubernetes.
 
 ### Lead Frontend Engineer (0→1)
 **Freebird · Santa Monica, CA · Sep 2016 – Jan 2021**
@@ -68,14 +68,14 @@ try-on campaign drove ~$400K/mo revenue lift. Detail on request.
 
 ## Current work & selected projects
 
-### AI Training & Evaluations — Mercor · micro1 · Handshake (concurrent contracts)
+### AI Training & Evaluations — Confidential clients (concurrent contracts)
 **Remote · Nov 2025 – Present**
-- Authored programming prompts + evaluation rubrics for an AI lab's frontend benchmark suite — head-to-head model comparisons vs frontier LLMs (Anthropic, OpenAI, Google, Meta) — React component architecture, TS strict patterns, Storybook-driven dev.
+- Authored programming prompts + evaluation rubrics for a frontier AI lab's frontend benchmark suite — head-to-head model comparisons vs frontier LLMs — React component architecture, TS strict patterns, Storybook-driven dev.
 - Built AI-driven developer UI for interactive coding environments: React 19, TanStack Start, Chakra UI, Storybook 10+, Nx.
 - Advised eng teams on integrating AI-assisted workflows (Claude Code, Cursor) into production.
 
-### ForgeKit — Open-Source MCP Suite (npm, 5,703+ installs)
-**Oct 2025 – Present**
+### ForgeKit — Open-Source MCP Suite (npm, 12,700+ downloads)
+**Jun 2024 – Present**
 - ForgeKit was scaffolded *by* ForgeKit — CLI, two MCP servers, Storybook integration, CI/CD bootstrapped using prior versions of itself; every release ships through its own pipeline. Recursive proof of production-readiness.
 - **ForgeKit Core CLI** (forgekit.cloud) — scaffolds production-ready Nx monorepos (React, Storybook, Vitest, Playwright, CI/CD); targets Chakra UI, shadcn/ui, Tamagui across web + RN.
 - **ForgeKit Figma MCP** (npm: forgekit-figma-mcp) — extracts Figma variables/design tokens; generates typed theme configs for Chakra, Tailwind, shadcn.

@@ -13,7 +13,7 @@
 WorkOS is one of the few shops where frontend *is* the product — they maintain **Radix
 UI** (ex-Modulz team on staff). Rich builds on Radix daily, implements a11y by hand
 (knows the ARIA contract), and ships open-source design-to-code tooling (ForgeKit,
-5,703+ npm installs) that syncs Figma tokens into Radix/shadcn. The role's literal job
+12,700+ npm downloads) that syncs Figma tokens into Radix/shadcn. The role's literal job
 — "contribute to Radix, build the component patterns product engineers rely on, set
 the UI quality bar" — is the exact work Rich already does. Tightest fit on the board.
 
@@ -57,7 +57,7 @@ Do this for real, this week. Beats any cold message.
 > Short version: ~10 years on the design–engineering seam — 50–200 component React
 > design systems (Storybook + Chromatic), accessibility by hand because I actually
 > know the ARIA contract, and lately open-source design-to-code tooling (ForgeKit,
-> 5,703+ npm installs) that syncs Figma tokens into Radix/shadcn.
+> 12,700+ npm downloads) that syncs Figma tokens into Radix/shadcn.
 >
 > Fastest way to see how I build: richtillman.xyz (live, Radix-based) and
 > forgekit.cloud. Happy to do a work sample whenever it's useful.
@@ -83,7 +83,7 @@ Do this for real, this week. Beats any cold message.
 > introduce myself directly. ~10 years on the design–engineering seam: I've built
 > 50–200 component React design systems (Storybook + Chromatic), I implement
 > accessibility by hand because I know the ARIA contract, and I ship open-source
-> design-to-code tooling (ForgeKit, 5,703+ npm installs) that syncs Figma tokens into
+> design-to-code tooling (ForgeKit, 12,700+ npm downloads) that syncs Figma tokens into
 > Radix/shadcn.
 >
 > Two proof points instead of a pitch: I just opened a small a11y fix to Radix itself

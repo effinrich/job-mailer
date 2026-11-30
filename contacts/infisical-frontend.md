@@ -45,7 +45,7 @@ SEND once Infisical application submitted. (Draft below = the original generic v
 > open-source security platform from the component layer up is exactly the mandate I
 > want. ~10 yrs on the design–engineering seam: 50–200 component React/TS systems built
 > from zero, accessibility by hand (I know the ARIA contract), and open-source dev
-> tooling (ForgeKit, MIT, ~5,700 npm installs). Live: richtillman.xyz · forgekit.cloud.
+> tooling (ForgeKit, MIT, 12,700+ npm downloads). Live: richtillman.xyz · forgekit.cloud.
 > Happy to do a work sample. Thanks — Rich · github.com/effinrich
 
 ## CHANNEL 3 — LinkedIn connect (≤300; find Infisical founder/recruiter)

@@ -21,9 +21,9 @@ double fit (the product AND how it's built).
 1. **20+ accessible data-viz components, custom hooks + Zustand, 40% rendering-overhead
    reduction** (Redesign Health) → maps directly to "performant UIs over complex
    financial data."
-2. **50+ component design system / 200-component library** → "standardize layouts +
+2. **74-component design system / 200-component library** → "standardize layouts +
    consistent UI patterns + component architecture."
-3. **B2B fintech dashboard, 8+ workflows, +35% NPS** (PHC Global) → finance-tools domain.
+3. **Healthtech platform, 8+ workflows, +35% NPS** (PHC Global) → finance-tools domain.
 4. **Design–engineering translator + Figma-to-code** → "drive look and feel,
    pixel-perfect, delightful."
 5. **ForgeKit / MCP / AI-dev tooling** → the "-AI" role differentiator.
