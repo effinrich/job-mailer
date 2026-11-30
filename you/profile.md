@@ -7,9 +7,9 @@ targets actually fit. Pulled from latest resume
 ## What I'm looking for
 - **Roles / titles:** Senior / Staff / Principal Frontend Engineer; Frontend Tech Lead. Design-systems / accessibility / React-platform / AI-dev-tooling flavored. Open to "Frontend that *is* the craft" IC roles over pure management.
 - **Company type / stage:** Startups & scale-ups where frontend quality is the product, not an afterthought. Design-system / dev-tooling / DX companies are the sweet spot (e.g. WorkOS-style). Small, fast-moving teams.
-- **Location / remote:** Remote (based Elizabethton, TN). Hybrid possible for the right team.
+- **Location / remote:** 100% remote (based Elizabethton, TN). No on-site or hybrid roles.
 - **Comp floor:** ~$175K+ base target (saw $175–250K + equity bands as the right neighborhood).
-- **Dealbreakers:** Frontend treated as second-class; no a11y culture; no design-system investment; heavy on-site mandates far from Elizabethton, TN.
+- **Dealbreakers:** Frontend treated as second-class; no a11y culture; no design-system investment; any on-site or hybrid mandate.
 
 ## My story (the 3-sentence version)
 Principal-level frontend engineer who builds production React UI apps and the design
